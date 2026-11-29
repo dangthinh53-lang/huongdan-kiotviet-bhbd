@@ -49,7 +49,8 @@ Không thấy cửa hàng của mình trong danh sách chi nhánh làm việc: t
 | "Hóa đơn đã có trả hàng, không thể hủy" | Hủy phiếu trả hàng trước rồi mới hủy hóa đơn (tài liệu 25) |
 | Bán hàng báo tồn âm / hết hàng nhưng hàng có trên kệ | Vẫn bán; báo cửa hàng trưởng nhập phiếu nhập còn treo (tài liệu 26, 13) |
 | Chọn sai phương thức thanh toán | Không hủy làm lại; nộp tiền theo Báo cáo cuối ngày (tài liệu 14) |
-| Lỡ bấm Hoàn thành phiếu kiểm kho / xuất hủy chưa được xác nhận | Không tạo phiếu bù; báo ngay Bộ phận Hệ thống kèm mã phiếu (tài liệu 06, 31) |
+| Lỡ bấm Hoàn thành phiếu kiểm kho chưa được BU BHBĐ xác nhận | Không tạo phiếu bù; báo ngay Bộ phận Hệ thống kèm mã phiếu (tài liệu 06) |
+| Lỡ lưu phiếu thu / phiếu chi | Không lập phiếu ngược; báo Bộ phận Hệ thống kèm mã phiếu (tài liệu 30) |
 | Lỡ tạo phiếu nhập không theo đơn (+ Nhập hàng) | Không tạo thêm phiếu; báo Bộ phận Hệ thống kèm mã PN (tài liệu 04) |
 
 ## Khi báo Bộ phận Hệ thống

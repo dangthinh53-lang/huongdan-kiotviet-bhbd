@@ -33,8 +33,9 @@
 | Đơn nào chưa nhập kho? | Lọc Đặt hàng nhập, bỏ trạng thái Hoàn thành | 26 |
 | Tồn kho âm? | Bán trước khi nhập kho; nhập ngay phiếu còn treo, không kiểm kho để làm tròn | 13 |
 | Kiểm kho xong có Hoàn thành ngay? | Không; Lưu tạm, chờ **BU BHBĐ xác nhận** | 06 |
-| Hàng hỏng, hết hạn? | Phiếu xuất hủy Lưu tạm, chờ **BU BHBĐ xác nhận** | 31 |
-| Trả hàng cho NCC? | Trả hàng nhập theo xác nhận của TTĐH | 15 |
+| Hàng hỏng, hết hạn? | Lập phiếu xuất hủy, ghi lý do, chụp ảnh | 07, 31 |
+| Thế nào là cận date? | Hạn dùng còn **dưới 30% vòng đời** (NSX → HSD); báo TTĐH | 31 |
+| Trả hàng cho NCC? | Chỉ khi **TTĐH xác nhận**; tạo từ phiếu nhập gốc | 15 |
 | Chuyển hàng sang cửa hàng khác? | Phiếu chuyển hàng; cửa hàng nhận phải bấm Nhận hàng | 05 |
 
 ## Tiền, báo cáo, tài khoản
@@ -43,7 +44,7 @@
 |---|---|---|
 | Cuối ngày nộp bao nhiêu tiền? | Báo cáo cuối ngày – Tổng hợp: Giá trị − Voucher (dòng Hóa đơn) | 08 |
 | Giao ca chốt tiền thế nào? | Báo cáo cuối ngày lọc theo giờ ca và phương thức | 18 |
-| Được tự lập phiếu chi không? | Chỉ khi có chứng từ và Đơn vị duyệt; không lập để bù lệch | 30 |
+| Được tự lập phiếu thu / chi không? | **Không.** Cửa hàng không lập phiếu thu, phiếu chi trên KiotViet | 30 |
 | Kế toán tỉnh lấy doanh thu? | Chọn từng cửa hàng của tỉnh; phân biệt chưa thuế / đã thuế | 27 |
 | Tồn kho của tỉnh? | Báo cáo hàng hóa – Giá trị kho, Xuất tất cả | 32 |
 | Hàng bán chạy / chậm bán? | Báo cáo hàng hóa – Bán hàng, Xuất nhập tồn | 33 |

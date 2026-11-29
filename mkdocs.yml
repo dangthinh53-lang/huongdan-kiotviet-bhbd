@@ -21,6 +21,8 @@ extra:
   generator: false
 extra_css:
   - stylesheets/extra.css
+extra_javascript:
+  - javascripts/quiz.js
 markdown_extensions:
   - admonition
   - attr_list
@@ -36,6 +38,8 @@ plugins:
       lang: en
 nav:
   - Trang chủ: index.md
+  - "Tổng hợp – tải bộ đầy đủ": tong-hop.md
+  - "Kiểm tra kiến thức": kiem-tra.md
   - "01. Bán hàng tại quầy": 01-ban-hang-tai-quay.md
   - "02. Trả hàng và đổi hàng": 02-tra-hang-doi-hang.md
   - "03. Đặt hàng nhập từ nhà cung cấp": 03-dat-hang-nhap-ncc.md
@@ -61,8 +65,8 @@ nav:
   - "27. Kế toán tỉnh lấy báo cáo doanh thu (có thuế / chưa thuế)": 27-bao-cao-doanh-thu-ke-toan-tinh.md
   - "28. Nhận hàng thiếu, thừa, hỏng so với đơn đặt hàng": 28-nhan-hang-thieu-thua-hong.md
   - "29. Thanh toán chuyển khoản, qr và voucher đúng cách tại quầy": 29-thanh-toan-chuyen-khoan-qr-voucher.md
-  - "30. Phiếu thu, phiếu chi trên sổ quỹ": 30-thu-chi-so-quy.md
-  - "31. Xử lý hàng cận date và hàng hỏng (xuất hủy có xác nhận)": 31-hang-can-date-hang-hong.md
+  - "30. Sổ quỹ: cửa hàng không tự lập phiếu thu, phiếu chi": 30-so-quy-khong-lap-phieu-thu-chi.md
+  - "31. Xử lý hàng cận date và hàng hỏng": 31-hang-can-date-hang-hong.md
   - "32. Báo cáo tồn kho và giá trị tồn kho của tỉnh": 32-bao-cao-ton-kho-tinh.md
   - "33. Báo cáo lợi nhuận, hàng bán chạy và hàng chậm bán": 33-loi-nhuan-hang-ban-chay-cham.md
   - "34. Đối chiếu doanh thu – tiền nộp – sổ quỹ của tỉnh (cuối tháng)": 34-doi-chieu-doanh-thu-tien-nop-tinh.md

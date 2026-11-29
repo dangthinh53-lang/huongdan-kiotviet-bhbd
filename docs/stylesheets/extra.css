@@ -1,4 +1,5 @@
 
+.qz{border:1px solid #dde3ea;border-radius:8px;padding:.6rem .9rem;margin:.8rem 0}.qz.ok{border-color:#2e7d32;background:#f1f8f2}.qz.bad{border-color:#c62828;background:#fdf2f2}.qz-q{margin:.2rem 0 .4rem}.qz-o{display:block;padding:.2rem .3rem;cursor:pointer;border-radius:4px}.qz-o:hover{background:#eef4fb}.qz-why{font-size:.85em;margin:.4rem 0 .1rem}
 :root{
   --vnp-blue:#005299; --vnp-navy:#002060; --vnp-yellow:#FDB813; --vnp-yellow2:#FFC000; --vnp-text:#53585F;
   --md-primary-fg-color:#005299; --md-primary-fg-color--light:#2f74b5; --md-primary-fg-color--dark:#002060;

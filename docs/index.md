@@ -11,7 +11,7 @@ hide:
 
 <p class="lead">Bộ tài liệu thao tác chuẩn cho các Đơn vị và Cửa hàng BHBĐ. Mỗi bước có ảnh chụp màn hình thực tế, <b>số trong vòng tròn đỏ</b> trên ảnh tương ứng với các mục đánh số trong phần chữ.</p>
 
-[Bắt đầu: Bán hàng tại quầy :material-arrow-right:](01-ban-hang-tai-quay.md){ .md-button .md-button--primary } [Liên hệ hỗ trợ](#lien-he-ho-tro){ .md-button .md-button--ghost }
+[Bắt đầu: Bán hàng tại quầy :material-arrow-right:](01-ban-hang-tai-quay.md){ .md-button .md-button--primary } [:material-download: Tải bộ tổng hợp](tong-hop.md){ .md-button .md-button--ghost } [:material-checkbox-marked-circle-outline: Làm bài kiểm tra](kiem-tra.md){ .md-button .md-button--ghost }
 
 </div>
 
@@ -155,7 +155,7 @@ hide:
 
     ---
 
-    Nhập kho hàng NCC giao **theo đúng đơn đặt hàng do TCT (TTĐH) đặt**.
+    Nhập kho hàng NCC giao **theo đúng đơn đặt hàng do TCT (TTĐH – Trung tâm đặt hàng BU) đặt**.
 
     [:octicons-arrow-right-24: Xem hướng dẫn](04-nhap-hang.md)
 
@@ -199,11 +199,11 @@ hide:
 
     [:octicons-arrow-right-24: Xem hướng dẫn](07-xuat-huy.md)
 
--   :material-calendar-alert:{ .lg .middle } <span class="code">31</span> **Xử lý hàng cận date và hàng hỏng (xuất hủy có xác nhận)**
+-   :material-calendar-alert:{ .lg .middle } <span class="code">31</span> **Xử lý hàng cận date và hàng hỏng**
 
     ---
 
-    Phát hiện sớm hàng cận date.
+    Phát hiện sớm hàng **cận date** (còn dưới 30% vòng đời).
 
     [:octicons-arrow-right-24: Xem hướng dẫn](31-hang-can-date-hang-hong.md)
 
@@ -253,13 +253,13 @@ hide:
 
     [:octicons-arrow-right-24: Xem hướng dẫn](14-xu-ly-chon-sai-phuong-thuc-thanh-toan.md)
 
--   :material-cash-multiple:{ .lg .middle } <span class="code">30</span> **Phiếu thu, phiếu chi trên sổ quỹ**
+-   :material-cash-multiple:{ .lg .middle } <span class="code">30</span> **Sổ quỹ: cửa hàng không tự lập phiếu thu, phiếu chi**
 
     ---
 
-    Lập phiếu thu / chi **đúng loại.
+    Cửa hàng chỉ **xem và đối chiếu** Sổ quỹ.
 
-    [:octicons-arrow-right-24: Xem hướng dẫn](30-thu-chi-so-quy.md)
+    [:octicons-arrow-right-24: Xem hướng dẫn](30-so-quy-khong-lap-phieu-thu-chi.md)
 
 -   :material-file-percent-outline:{ .lg .middle } <span class="code">27</span> **Kế toán tỉnh lấy báo cáo doanh thu (có thuế / chưa thuế)**
 

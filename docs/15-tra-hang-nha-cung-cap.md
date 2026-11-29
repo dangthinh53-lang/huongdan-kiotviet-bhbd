@@ -6,17 +6,17 @@
 |---|---|
 | **Mục đích** | Trả lại NCC hàng lỗi, hỏng, cận date hoặc giao thừa **đã nhập kho**, ghi đúng trên phiếu nhập gốc để công nợ và thanh toán NCC khớp. |
 | **Người thực hiện** | Cửa hàng trưởng (nhân viên chỉ chuẩn bị hàng và chứng từ) |
-| **Thời điểm** | Khi NCC đến nhận lại hàng và đã có xác nhận trả hàng |
+| **Thời điểm** | Khi NCC đến nhận lại hàng và **TTĐH đã xác nhận** trả hàng |
 
 !!! tip "Cách đọc"
     Số trong **vòng tròn đỏ** trên ảnh tương ứng với mục <span class="num">1</span> <span class="num">2</span> <span class="num">3</span>… trong phần chữ của bước đó; **khung đỏ** khoanh vùng cần bấm hoặc cần kiểm tra.
 
 ## Quy định bắt buộc
 
-!!! important "CHỈ TRẢ HÀNG TỪ PHIẾU NHẬP GỐC – CÓ XÁC NHẬN CỦA TTĐH / NCC"
+!!! important "CHỈ TRẢ HÀNG TỪ PHIẾU NHẬP GỐC – PHẢI CÓ XÁC NHẬN CỦA TTĐH"
     Phiếu trả hàng nhập phải tạo bằng nút **Trả hàng nhập** trên **phiếu nhập (PN) gốc** của lô hàng đó. **Không** dùng nút **+ Trả hàng nhập** để tự tạo phiếu không gắn phiếu nhập.
 
-    Chỉ trả khi **NCC đã đồng ý nhận lại** và TTĐH đã được báo; số lượng trả **không vượt** số lượng đã nhập trên phiếu.
+    Chỉ trả khi **TTĐH (Trung tâm đặt hàng BU) đã xác nhận** và NCC đồng ý nhận lại; số lượng trả **không vượt** số lượng đã nhập trên phiếu.
 
     Hàng **chưa nhập kho** (phát hiện lỗi ngay lúc giao): **không nhập phần đó** (tài liệu 04), không cần làm phiếu trả.
 

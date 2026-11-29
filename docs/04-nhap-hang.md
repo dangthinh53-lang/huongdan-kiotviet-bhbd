@@ -9,7 +9,7 @@
 
 | Thông tin | Nội dung |
 |---|---|
-| **Mục đích** | Nhập kho hàng NCC giao **theo đúng đơn đặt hàng do TCT (TTĐH) đặt**, đúng số lượng thực nhận, để phiếu nhập khớp với đơn và với hóa đơn thanh toán cho NCC. |
+| **Mục đích** | Nhập kho hàng NCC giao **theo đúng đơn đặt hàng do TCT (TTĐH – Trung tâm đặt hàng BU) đặt**, đúng số lượng thực nhận, để phiếu nhập khớp với đơn và với hóa đơn thanh toán cho NCC. |
 | **Người thực hiện** | Cửa hàng trưởng hoặc nhân viên nhận hàng |
 | **Thời điểm** | Ngay khi kiểm đếm xong hàng NCC giao, trước khi bày bán |
 
@@ -18,7 +18,7 @@
 
 ## Quy định bắt buộc
 
-!!! important "CHỈ NHẬP KHO THEO ĐƠN ĐẶT HÀNG CỦA TCT (TTĐH) – KHÔNG TỰ TẠO PHIẾU NHẬP (PO)"
+!!! important "CHỈ NHẬP KHO THEO ĐƠN ĐẶT HÀNG CỦA TCT (TTĐH – TRUNG TÂM ĐẶT HÀNG BU) – KHÔNG TỰ TẠO PHIẾU NHẬP (PO)"
     Mọi phiếu nhập phải được tạo bằng nút **Tạo phiếu nhập** trên **đơn đặt hàng nhập (PDN)** của TCT/TTĐH. **Không** dùng nút **+ Nhập hàng** để tự tạo phiếu nhập.
 
     Lý do: NCC được **thanh toán theo đơn đặt hàng của TCT**. Phiếu nhập tự tạo không gắn với đơn → đơn TTĐH vẫn treo ở trạng thái chờ, số lượng nhập không khớp đơn, **dẫn đến lệch hóa đơn thanh toán cho NCC** (thanh toán thiếu, thừa hoặc trùng).

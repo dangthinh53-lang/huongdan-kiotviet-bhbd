@@ -21,7 +21,7 @@
 <span class="num">1</span> Vào menu **Sổ quỹ**.  
 <span class="num">2</span> Chọn **quỹ tiền** cần xem: Tiền mặt, Ngân hàng, Ví điện tử hoặc Tổng quỹ.  
 <span class="num">3</span> Đọc **Quỹ đầu kỳ, Tổng thu, Tổng chi, Tồn quỹ** theo khoảng thời gian đang chọn. Đối chiếu tồn quỹ tiền mặt với tiền thực tế trong két.  
-<span class="num">4</span> Lập **Phiếu thu / Phiếu chi** cho các khoản thu chi ngoài bán hàng (nếu được phép).  
+<span class="num">4</span> Cửa hàng **không lập Phiếu thu / Phiếu chi** (tài liệu 30).  
 
 <figure markdown="span">
   ![Sổ quỹ tiền mặt](img/q1_soquy.jpg){ loading=lazy }

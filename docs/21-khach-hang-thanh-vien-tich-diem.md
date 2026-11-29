@@ -47,7 +47,7 @@
 
 ## Bước 3. Tích điểm và dùng điểm
 
-Khi hóa đơn đã gắn khách thành viên, điểm được **tự cộng** theo chương trình tích điểm của chuỗi sau khi thanh toán (chỉ với mặt hàng có áp dụng tích điểm).
+Khi hóa đơn đã gắn khách thành viên, điểm được **tự cộng** sau khi thanh toán: **tích 1% giá trị hóa đơn** (ví dụ hóa đơn 200.000 đ → tích 2.000 đ điểm), chỉ với mặt hàng có áp dụng tích điểm.
 
 - Khách muốn **dùng điểm**: mở **Thanh toán nhiều phương thức** (nút ⋮ như với voucher, tài liệu 01), chọn **Điểm** và nhập số điểm khách dùng; phần còn thiếu chọn Tiền mặt / Chuyển khoản.
 - Nút **Điểm** chỉ hiện khi hóa đơn đã gắn khách và khách có đủ điểm theo quy định của chương trình.
