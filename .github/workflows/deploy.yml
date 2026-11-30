@@ -1,4 +1,4 @@
-name: Deploy MkDocs
+name: Dựng tài liệu và trang web
 on:
   push:
     branches: [main]
@@ -15,11 +15,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "20"
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install mkdocs-material
-      - run: mkdocs build --strict
+      - name: Cài công cụ
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-writer fonts-liberation fonts-dejavu-core >/dev/null
+          pip install -q mkdocs-material
+          cd nguon && npm install --silent
+      - name: Dựng Word, PDF và trang web
+        run: |
+          cd nguon
+          node build.js
+          (cd ../_out && soffice --headless --convert-to pdf HDNV_KiotViet_00_Tong_hop.docx HDNV_KiotViet_KT_Bo_cau_hoi_kiem_tra.docx)
+          node mkmd.js
+          cd .. && mkdir -p docs/word && cp _out/*.docx docs/word/
+          mkdocs build --strict
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

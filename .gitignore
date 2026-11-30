@@ -1,0 +1,6 @@
+docs/
+_out/
+site/
+node_modules/
+nguon/node_modules/
+mkdocs.yml

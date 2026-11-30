@@ -1,0 +1,1 @@
+{ "name": "huongdan-kiotviet-bhbd", "private": true, "scripts": { "build": "node build.js && node mkmd.js" }, "dependencies": { "docx": "9.8.1" } }
