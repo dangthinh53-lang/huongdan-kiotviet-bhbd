@@ -1,10 +1,10 @@
 # Tổng hợp bộ tài liệu
 
-<p class="doc-code">CẬP NHẬT 29/11/2026 · 33 TÀI LIỆU</p>
+<p class="doc-code">CẬP NHẬT 30/11/2026 · 34 TÀI LIỆU</p>
 
 Toàn bộ hướng dẫn gộp thành **một file**, có trang bìa, mục lục theo nhóm, các quy định bắt buộc và bảng thuật ngữ. File được **tự cập nhật** mỗi khi có tài liệu mới hoặc sửa đổi.
 
-[:material-file-pdf-box: Tải bản PDF (18.4 MB)](files/HDNV_KiotViet_00_Tong_hop.pdf){ .md-button .md-button--primary download } [:material-file-word-box: Tải bản Word (14.0 MB)](files/HDNV_KiotViet_00_Tong_hop.docx){ .md-button download }
+[:material-file-pdf-box: Tải bản PDF (18.6 MB)](files/HDNV_KiotViet_00_Tong_hop.pdf){ .md-button .md-button--primary download } [:material-file-word-box: Tải bản Word (14.2 MB)](files/HDNV_KiotViet_00_Tong_hop.docx){ .md-button download }
 
 ## Danh sách tài liệu
 
@@ -14,6 +14,7 @@ Toàn bộ hướng dẫn gộp thành **một file**, có trang bìa, mục l�
 |---|---|
 | **24** | [Lịch công việc hằng ngày của cửa hàng trên KiotViet](24-lich-cong-viec-hang-ngay.md) |
 | **23** | [Bắt đầu với KiotViet cho cửa hàng mới](23-bat-dau-voi-kiotviet.md) |
+| **38** | [In hóa đơn k80 bị co chữ, lệch lề: bỏ căn lề để bill ra đúng](38-chinh-le-in-hoa-don-k80.md) |
 | **37** | [Câu hỏi thường gặp (faq)](37-cau-hoi-thuong-gap.md) |
 | **36** | [Xử lý sự cố thường gặp](36-xu-ly-su-co-thuong-gap.md) |
 | **35** | [Tài khoản nhân viên: mới, nghỉ việc, chuyển cửa hàng](35-tai-khoan-nhan-vien.md) |

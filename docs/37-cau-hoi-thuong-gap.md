@@ -49,6 +49,7 @@
 | Tồn kho của tỉnh? | Báo cáo hàng hóa – Giá trị kho, Xuất tất cả | 32 |
 | Hàng bán chạy / chậm bán? | Báo cáo hàng hóa – Bán hàng, Xuất nhập tồn | 33 |
 | Nhân viên mới / nghỉ việc? | Gửi yêu cầu cho Bộ phận Hệ thống BU BHBĐ | 35 |
+| Bill in bị co chữ, số tiền xuống dòng? | Hộp thoại in: Lề Không có, bỏ Đầu trang và chân trang, khổ 80 mm | 38 |
 | Máy in, máy quét, mất mạng? | Theo bảng xử lý sự cố | 36 |
 | Việc hằng ngày cần làm? | Lịch công việc hằng ngày | 24 |
 

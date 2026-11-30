@@ -18,6 +18,7 @@
 | **Mất mạng / web không tải** | Kiểm tra wifi, modem (tắt bật lại 30 giây); thử mở trang khác; dùng 4G điện thoại phát wifi tạm | Ghi tay hóa đơn (mã hàng, SL, tiền, giờ), nhập lại khi có mạng; báo Bộ phận Hệ thống |
 | **Máy in không in** | Máy bật, có giấy, đúng chiều giấy; là máy in mặc định; trình duyệt không chặn cửa sổ in | In lại từ danh sách Hóa đơn; báo Bộ phận Hệ thống |
 | **In ra giấy trắng / mờ** | Giấy in nhiệt lắp ngược mặt; hết giấy | Thay cuộn giấy |
+| **Bill co nhỏ, số tiền xuống dòng, có ngày giờ / đường link** | Hộp thoại in: Lề **Không có**, bỏ tick **Đầu trang và chân trang**, khổ 80 mm | Theo tài liệu 38 |
 | **Máy quét không nhận** | Cắm lại USB; bấm vào ô Tìm hàng (F3) trước khi quét | Gõ mã hàng bằng tay, báo thay máy |
 | **Quét ra chữ lạ / sai mã** | Bộ gõ tiếng Việt (Unikey/EVKey) chuyển sang **E** khi bán hàng | Báo Bộ phận Hệ thống |
 | **Quét không ra hàng** | Thử gõ tên hàng; hàng chưa có mã vạch trên hệ thống | Gửi ảnh mã vạch + tên hàng cho Bộ phận Hệ thống; không bán bằng mặt hàng khác |

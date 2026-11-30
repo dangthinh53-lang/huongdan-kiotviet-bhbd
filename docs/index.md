@@ -35,6 +35,14 @@ hide:
 
     [:octicons-arrow-right-24: Xem hướng dẫn](23-bat-dau-voi-kiotviet.md)
 
+-   :material-printer-pos-outline:{ .lg .middle } <span class="code">38</span> **In hóa đơn k80 bị co chữ, lệch lề: bỏ căn lề để bill ra đúng**
+
+    ---
+
+    Sửa lỗi hóa đơn in ra **bị co nhỏ.
+
+    [:octicons-arrow-right-24: Xem hướng dẫn](38-chinh-le-in-hoa-don-k80.md)
+
 -   :material-frequently-asked-questions:{ .lg .middle } <span class="code">37</span> **Câu hỏi thường gặp (faq)**
 
     ---
