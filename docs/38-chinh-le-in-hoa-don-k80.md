@@ -25,7 +25,7 @@
 ## Nguyên nhân
 
 !!! important "LỖI DO HỘP THOẠI IN CỦA TRÌNH DUYỆT, KHÔNG PHẢI DO KIOTVIET HAY MÁY IN"
-    Trình duyệt (Chrome, Cốc Cốc, Edge) mặc định **Lề: Mặc định** (chừa khoảng 1 cm mỗi bên) và **bật Đầu trang và chân trang**.
+    Trình duyệt (Chrome, Cốc Cốc, Edge) mặc định **Lề: Mặc định**: chừa khoảng 1 cm mỗi bên và in thêm đầu trang, chân trang (ngày giờ, đường link).
 
     Với giấy K80 (rộng 80 mm), phần lề chiếm gần 1/4 khổ giấy, nên nội dung bị thu nhỏ và cột tiền không đủ chỗ.
 
@@ -37,19 +37,23 @@
 - Bán một hóa đơn thử (hoặc in lại hóa đơn cũ từ **Hóa đơn → chọn hóa đơn → In**).
 - Khi cửa sổ **In** của trình duyệt hiện ra, làm tiếp Bước 2. Nếu máy đang in thẳng không hiện cửa sổ, bấm **Ctrl + P** trên trang in.
 
-## Bước 2. Chỉnh thiết lập trong hộp thoại in
+## Bước 2. Chỉnh lề trong hộp thoại in
 
-| Mục trong hộp thoại in | Chọn | Ghi chú |
-|---|---|---|
-| **Máy in đích** | Đúng **máy in hóa đơn K80** | Không chọn "Lưu dưới dạng PDF" hay máy in A4 |
-| **Tùy chọn cài đặt khác** | Bấm để mở rộng | Các mục bên dưới nằm trong phần này |
-| **Khổ giấy** | **80 mm** (tên tùy máy: *80(72.1) x 297 mm*, *Roll Paper 80 x 297 mm*, *80mm*) | Không để A4, Letter |
-| **Lề** | **Không có** | Mục quan trọng nhất: bỏ căn lề |
-| **Tỷ lệ** | **Mặc định** (100) | Không chọn "Vừa với vùng in được" |
-| **Đầu trang và chân trang** | **Bỏ tick** | Mất dòng ngày giờ và đường link |
-| **Đồ họa nền** | Tick | In rõ logo, đường kẻ |
+Ở đầu khung bên phải, mục **Đích**: chọn đúng **máy in hóa đơn K80** (không chọn "Lưu dưới dạng PDF"). Sau đó:
 
-Kiểm tra khung **xem trước** bên trái: cột tiền nằm trên **một dòng**, không còn ngày giờ / link. Bấm **In**.
+<span class="num">1</span> Bấm **Chế độ cài đặt khác** để mở thêm các mục.  
+<span class="num">2</span> **Khổ giấy**: chọn **80 mm** (tên tùy máy in: *80(72.1) x 297 mm*, *Roll Paper 80 x 297 mm*…). Không để A4.  
+<span class="num">3</span> **Lề**: chọn **Không**. Đây là chỗ bỏ căn lề; khi chọn Không, dòng **ngày giờ** và **đường link** cũng không in ra nữa.  
+<span class="num">4</span> **Tỷ lệ**: để **Mặc định**.  
+<span class="num">5</span> **Đồ họa nền**: tick để in rõ logo, đường kẻ.  
+<span class="num">6</span> Bấm **In** (khi đích là PDF, nút này ghi **Lưu**).  
+
+Xem khung **xem trước** bên trái: cột tiền nằm trên **một dòng**, không còn ngày giờ / link. Trình duyệt **tự nhớ** thiết lập này cho các lần in sau trên máy đó.
+
+<figure markdown="span">
+  ![Hộp thoại in của trình duyệt: Lề chọn Không](img/in_hopthoai.jpg){ loading=lazy }
+  <figcaption>Hình 2. Hộp thoại in của trình duyệt: Lề chọn Không</figcaption>
+</figure>
 
 ## Bước 3. Kiểm tra thiết lập in trên KiotViet
 
@@ -64,7 +68,7 @@ Chi tiết các thiết lập máy bán hàng ở tài liệu 23.
 
 <figure markdown="span">
   ![Thiết lập in trên máy bán hàng](img/b3_thietlap_in.jpg){ loading=lazy }
-  <figcaption>Hình 2. Thiết lập in trên máy bán hàng</figcaption>
+  <figcaption>Hình 3. Thiết lập in trên máy bán hàng</figcaption>
 </figure>
 
 ## Bước 4. Nếu vẫn sai: chỉnh khổ giấy của máy in trên Windows

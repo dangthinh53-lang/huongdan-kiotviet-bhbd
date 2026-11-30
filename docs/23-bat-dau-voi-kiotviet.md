@@ -45,7 +45,7 @@ Bấm biểu tượng **máy in** trên thanh trên cùng của màn hình bán 
 <span class="num">3</span> **Chọn mẫu in**: dùng mẫu hóa đơn chuẩn của chuỗi đã được cài sẵn.  
 <span class="num">4</span> Bấm **Xong**.  
 
-**Máy in nhiệt**: cài driver máy in trên máy tính, đặt làm **máy in mặc định**, khổ giấy **K80 (giấy cuộn rộng 80 mm)**. In thử một hóa đơn; chữ bị cắt hoặc quá nhỏ thì kiểm tra lại khổ giấy và tỷ lệ in **100%**, **Lề: Không có** trong hộp thoại in của trình duyệt (tài liệu 38).
+**Máy in nhiệt**: cài driver máy in trên máy tính, đặt làm **máy in mặc định**, khổ giấy **K80 (giấy cuộn rộng 80 mm)**. In thử một hóa đơn; chữ bị cắt hoặc quá nhỏ thì kiểm tra lại khổ giấy và tỷ lệ in **100%**, **Lề: Không** trong hộp thoại in của trình duyệt (tài liệu 38).
 
 <figure markdown="span">
   ![Thiết lập in hóa đơn](img/b3_thietlap_in.jpg){ loading=lazy }

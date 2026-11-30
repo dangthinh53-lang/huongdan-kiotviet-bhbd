@@ -4,7 +4,7 @@
 
 Toàn bộ hướng dẫn gộp thành **một file**, có trang bìa, mục lục theo nhóm, các quy định bắt buộc và bảng thuật ngữ. File được **tự cập nhật** mỗi khi có tài liệu mới hoặc sửa đổi.
 
-[:material-file-pdf-box: Tải bản PDF (18.6 MB)](files/HDNV_KiotViet_00_Tong_hop.pdf){ .md-button .md-button--primary download } [:material-file-word-box: Tải bản Word (14.2 MB)](files/HDNV_KiotViet_00_Tong_hop.docx){ .md-button download }
+[:material-file-pdf-box: Tải bản PDF (18.7 MB)](files/HDNV_KiotViet_00_Tong_hop.pdf){ .md-button .md-button--primary download } [:material-file-word-box: Tải bản Word (14.2 MB)](files/HDNV_KiotViet_00_Tong_hop.docx){ .md-button download }
 
 ## Danh sách tài liệu
 
