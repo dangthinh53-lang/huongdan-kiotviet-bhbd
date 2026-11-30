@@ -1891,6 +1891,7 @@ module.exports.push({
           ["\"Hóa đơn đã có trả hàng, không thể hủy\"", "Hủy phiếu trả hàng trước rồi mới hủy hóa đơn (tài liệu 25)"],
           ["Bán hàng báo tồn âm / hết hàng nhưng hàng có trên kệ", "Vẫn bán; báo cửa hàng trưởng nhập phiếu nhập còn treo (tài liệu 26, 13)"],
           ["Chọn sai phương thức thanh toán", "Không hủy làm lại; nộp tiền theo Báo cáo cuối ngày (tài liệu 14)"],
+          ["Lỡ tắt nút VAT, khách cần trả bị giảm", "Bật lại trước khi thanh toán; đã thanh toán thì xử lý theo tài liệu 39"],
           ["Lỡ bấm Hoàn thành phiếu kiểm kho chưa được BU BHBĐ xác nhận", "Không tạo phiếu bù; báo ngay Bộ phận Hệ thống kèm mã phiếu (tài liệu 06)"],
           ["Lỡ lưu phiếu thu / phiếu chi", "Không lập phiếu ngược; báo Bộ phận Hệ thống kèm mã phiếu (tài liệu 30)"],
           ["Lỡ tạo phiếu nhập không theo đơn (+ Nhập hàng)", "Không tạo thêm phiếu; báo Bộ phận Hệ thống kèm mã PN (tài liệu 04)"]] } },
@@ -1919,6 +1920,7 @@ module.exports.push({
         rows: [
           ["Khách chuyển khoản, chọn gì?", "Chọn **Chuyển khoản**, chỉ thanh toán khi tiền đã vào tài khoản", "29"],
           ["Voucher không đủ tiền?", "Chọn tiếp Tiền mặt / Chuyển khoản cho phần còn lại", "29, 14"],
+          ["Nút VAT trên màn hình bán hàng bị tắt?", "Luôn để bật (xanh); đã bán thì CHT hủy và lập lại trong ngày", "39"],
           ["Đã chọn sai phương thức thanh toán?", "Không sửa được; nộp tiền theo Báo cáo cuối ngày (Giá trị − Voucher)", "14"],
           ["Khách đổi / trả hàng?", "Làm phiếu Trả hàng từ hóa đơn gốc", "02"],
           ["Muốn hủy hóa đơn bán sai?", "Theo quy định hủy; hóa đơn đã có trả hàng phải hủy phiếu trả trước", "16, 25"],
@@ -2015,4 +2017,64 @@ module.exports.push({
     ["Bill bị cắt mất chữ bên phải", "Khổ giấy đang để 58 mm hoặc Tỷ lệ > 100; chọn 80 mm, Tỷ lệ Mặc định."],
   ],
   keys: "Ctrl + P: mở hộp thoại in",
+});
+module.exports.push({
+  file: "HDNV_KiotViet_39_Tat_nham_VAT_tren_man_hinh_ban_hang",
+  code: "39",
+  title: "CẢNH BÁO: TẮT NHẦM NÚT VAT TRÊN MÀN HÌNH BÁN HÀNG",
+  info: [
+    ["Mục đích", "Cảnh báo hậu quả khi **tắt nút VAT** lúc bán hàng, cách kiểm tra trước khi thanh toán và cách khắc phục hóa đơn đã bán thiếu VAT."],
+    ["Người thực hiện", "Thu ngân (kiểm tra mỗi hóa đơn); cửa hàng trưởng (khắc phục)"],
+    ["Thời điểm", "Mỗi lần thanh toán; khắc phục **ngay trong ngày** khi phát hiện"],
+  ],
+  sections: [
+    { h: "Quy định bắt buộc",
+      formula: { title: "NÚT VAT LUÔN BẬT (MÀU XANH) – TUYỆT ĐỐI KHÔNG TẮT", lines: [
+        "Giá trên máy là giá **chưa thuế**; **VAT 8%** được cộng vào để ra **Khách cần trả** đúng giá niêm yết.",
+        "Tắt VAT: **Khách cần trả giảm khoảng 7,4%** (ví dụ 35.000 → 32.407), hóa đơn **không có thuế**.",
+        "Hậu quả: **thu thiếu tiền** của khách, **sai doanh thu và thuế VAT** đầu ra (tài liệu 27), lệch tiền nộp.",
+        "Không có trường hợp nào cửa hàng được tắt VAT. Khách yêu cầu giảm giá: không dùng nút VAT."] } },
+    { h: "Nhận biết: VAT đang bật",
+      steps: [
+        [1, "Nút **VAT** màu **xanh**, gạt sang phải."],
+        [2, "Dòng VAT có số tiền thuế (ví dụ **2.593**)."],
+        [3, "**Khách cần trả** = Tổng tiền hàng + VAT, **bằng giá trên tem/kệ** (ví dụ **35.000**)."]],
+      img: "vat1_bat", cap: "Đúng: VAT bật, khách cần trả bằng giá niêm yết" },
+    { h2: true, h: "Nhận biết: VAT bị tắt (sai)",
+      steps: [
+        [1, "Nút **VAT** màu **xám**, gạt sang trái."],
+        [2, "Dòng VAT = **0**."],
+        [3, "**Khách cần trả** nhỏ hơn giá niêm yết (ví dụ **32.407** thay vì 35.000)."]],
+      after: "Thấy nút xám: **bấm lại để bật** (chuyển xanh) **trước khi bấm Thanh toán**. Nút VAT tính riêng cho từng hóa đơn; hóa đơn mới mặc định bật, nhưng vẫn phải nhìn lại mỗi lần.",
+      img: "vat2_tat", cap: "Sai: VAT tắt, khách cần trả bị giảm" },
+    { h: "Kiểm tra trước khi bấm Thanh toán",
+      formula: { title: "3 GIÂY KIỂM TRA: NÚT VAT XANH – CÓ SỐ THUẾ – KHÁCH CẦN TRẢ ĐÚNG GIÁ KỆ", lines: [
+        "Số tiền máy báo **thấp hơn** tổng giá trên tem: dừng lại, kiểm tra nút VAT.",
+        "Không bấm vào vùng nút VAT khi thao tác nhanh (nút nằm ngay dưới ô Mã coupon)."] } },
+    { h: "Khắc phục khi đã thanh toán hóa đơn tắt VAT",
+      table: { size: 19, widths: [2600, 4200, 2838], header: ["Tình huống", "Cách xử lý", "Tài liệu"],
+        rows: [
+          ["**Phát hiện trong ngày**, hóa đơn chưa có trả hàng", "Cửa hàng trưởng **hủy hóa đơn sai** (chọn hủy luôn phiếu thanh toán) rồi **lập lại hóa đơn mới** đúng hàng, **VAT bật**, đúng phương thức thanh toán", "16, 25"],
+          ["Hóa đơn sai **đã có phiếu trả hàng**", "Hủy phiếu trả hàng trước, rồi hủy hóa đơn và lập lại", "25"],
+          ["Phát hiện **sau ngày bán**", "**Không tự hủy.** Báo Bộ phận Hệ thống BU BHBĐ kèm mã hóa đơn", "—"],
+          ["**Tiền đã thu thiếu** so với hóa đơn lập lại", "Nộp tiền theo **Báo cáo cuối ngày** (đã gồm hóa đơn lập lại); phần chênh lệch xử lý theo quy định của Đơn vị", "08, 14"],
+          ["Khách đã trả đủ giá kệ nhưng hóa đơn tắt VAT", "Vẫn hủy và lập lại để hóa đơn có VAT; tiền két khớp với hóa đơn mới", "16"]] } },
+    { h: "Tìm các hóa đơn bị tắt VAT",
+      steps: [
+        [1, "Vào **Đơn hàng → Hóa đơn**, chọn chi nhánh và thời gian. Bấm biểu tượng **☷** (chọn cột)."],
+        [2, "Tick cột **VAT**."]],
+      img: "vat3_cot", cap: "Bật cột VAT trong danh sách hóa đơn" },
+    { h2: true, h: "Rà cột VAT",
+      steps: [
+        [1, "Cột **VAT**: hóa đơn bán hàng bình thường luôn có số thuế."],
+        [2, "Dòng tổng VAT cả kỳ. Hóa đơn nào **VAT = 0** (trong khi Tổng tiền hàng > 0) là hóa đơn bị tắt VAT."]],
+      after: "Nhiều hóa đơn: bấm **Xuất file**, lọc cột VAT = 0 trong Excel. Gửi danh sách mã hóa đơn cho cửa hàng trưởng / Bộ phận Hệ thống xử lý theo bảng trên.",
+      img: "vat4_dsvat", cap: "Danh sách hóa đơn có cột VAT" },
+  ],
+  notes: [
+    ["Kế toán tỉnh", "Cuối ngày / cuối tháng rà hóa đơn VAT = 0 của các cửa hàng (bảng kê thuế VAT – tài liệu 27) để phát hiện sớm."],
+    ["Hàng không chịu thuế (nếu có)", "Mặt hàng đã được thiết lập thuế suất 0% vẫn để nút VAT bật; hệ thống tự tính đúng thuế từng mặt hàng."],
+    ["Tắt nhầm nhiều lần", "Báo Bộ phận Hệ thống BU BHBĐ để rà quyền thao tác của tài khoản."],
+  ],
+  keys: "",
 });
