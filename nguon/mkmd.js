@@ -81,6 +81,8 @@ fs.writeFileSync(path.join(D, "index.md"), [
   "",
   "</div>", "",
   ...GROUPS.flatMap(([g, codes]) => [`## ${g}`, "", '<div class="grid cards" markdown>', "", ...codes.map(card), "</div>", ""]),
+  "## Trưng bày cửa hàng", "", '<div class="grid cards" markdown>', "",
+  ...require("./baigiang.js").map(b => `-   :material-${b.icon}:{ .lg .middle } **[${b.title}](${b.slug}.md)**\n\n    ---\n\n    ${b.desc}\n`), "</div>", "",
   "## Liên hệ hỗ trợ", "",
   '<div class="contact" markdown>',
   "**Bộ phận Hệ thống BU BHBĐ**", "",
@@ -146,6 +148,26 @@ function renderQuiz(){
 }
 if(window.document$) document$.subscribe(renderQuiz); else document.addEventListener("DOMContentLoaded",renderQuiz);
 `);
+
+
+// ===== Bài giảng dạng slide =====
+const BAIGIANG = require("./baigiang.js");
+for (const b of BAIGIANG) {
+  const src = path.join(__dirname, "baigiang", b.slug), dst = path.join(D, "baigiang", b.slug);
+  fs.mkdirSync(dst, { recursive: true });
+  const imgs = fs.readdirSync(src).filter(f => f.endsWith(".jpg")).sort();
+  for (const f of fs.readdirSync(src)) fs.copyFileSync(path.join(src, f), path.join(dst, f));
+  const mb = (fs.statSync(path.join(src, b.pdf)).size / 1048576).toFixed(1);
+  const L = [`# ${b.title}`, "", `<p class="doc-code">BÀI GIẢNG · ${imgs.length} SLIDE</p>`, "", b.desc, "",
+    `[:material-file-pdf-box: Tải bản PDF (${mb} MB)](baigiang/${b.slug}/${b.pdf}){ .md-button .md-button--primary download }`, "",
+    "## Nội dung", "", ...b.parts.map(([t, a, z]) => `- [${t}](#p${a}) – slide ${a}–${z}`), ""];
+  for (const [t, a, z] of b.parts) {
+    L.push(`## ${t} { #p${a} }`, "");
+    for (let i = a; i <= z && i <= imgs.length; i++)
+      L.push(`<figure markdown="span">`, `  ![Slide ${i}](baigiang/${b.slug}/${imgs[i - 1]}){ loading=lazy }`, `  <figcaption>Slide ${i}</figcaption>`, `</figure>`, "");
+  }
+  fs.writeFileSync(path.join(D, `${b.slug}.md`), L.join("\n"));
+}
 
 fs.writeFileSync(path.join(D, "stylesheets", "extra.css"), `
 .qz{border:1px solid #dde3ea;border-radius:8px;padding:.6rem .9rem;margin:.8rem 0}.qz.ok{border-color:#2e7d32;background:#f1f8f2}.qz.bad{border-color:#c62828;background:#fdf2f2}.qz-q{margin:.2rem 0 .4rem}.qz-o{display:block;padding:.2rem .3rem;cursor:pointer;border-radius:4px}.qz-o:hover{background:#eef4fb}.qz-why{font-size:.85em;margin:.4rem 0 .1rem}
@@ -255,6 +277,7 @@ nav:
   - Trang chủ: index.md
   - "Tổng hợp – tải bộ đầy đủ": tong-hop.md
   - "Kiểm tra kiến thức": kiem-tra.md
+${require("./baigiang.js").map(b => `  - "Trưng bày: ${b.title}": ${b.slug}.md`).join("\n")}
 ${nav.map(n => `  - "${n.code}. ${nice(n.title).replace(/"/g, "'")}": ${n.name}`).join("\n")}
 `;
 fs.writeFileSync(path.join(ROOT, "mkdocs.yml"), yml);

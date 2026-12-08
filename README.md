@@ -13,6 +13,7 @@ Toàn bộ nội dung nằm trong thư mục **`nguon/`**. Mỗi lần đẩy (p
 | `nguon/quiz.js` | Bộ câu hỏi kiểm tra (`a` = đáp án đúng, 0 = A) |
 | `nguon/anh/` | Ảnh đã đánh số (JPG), tên file = tên dùng trong `img:` |
 | `nguon/video/` | Video theo mã tài liệu (`04.mp4`…) |
+| `nguon/baigiang.js`, `nguon/baigiang/<slug>/` | Bài giảng dạng slide (ảnh slide `s-01.jpg`… + file PDF), ví dụ Trưng bày theo Planogram |
 | `nguon/build.js`, `nguon/mkmd.js` | Script dựng Word và trang web (không cần sửa) |
 
 ## Sửa một tài liệu
@@ -44,3 +45,9 @@ cd nguon && npm install && ./make.sh && cd .. && mkdocs serve
 ```
 
 Lỗi khi dựng (thiếu dấu phẩy, ngoặc) sẽ báo đỏ ở tab Actions; trang web giữ bản cũ cho đến khi sửa xong.
+
+## Thêm bài giảng dạng slide (PowerPoint)
+
+1. Xuất PowerPoint ra PDF, rồi ra ảnh từng slide (`pdftoppm -jpeg -scale-to-x 1400 -scale-to-y -1 file.pdf s`), đặt ảnh `s-01.jpg`… và file PDF vào `nguon/baigiang/<slug>/`.
+2. Khai báo trong `nguon/baigiang.js`: `slug`, `title`, `desc`, `pdf`, các phần `parts`.
+3. Push. Trang bài giảng tự có trên trang chủ (mục **Trưng bày cửa hàng**) và thanh menu.
